@@ -73,14 +73,6 @@ h1 {
     text-align: center;
 }
 
-.title-orange {
-    color: #800000; /* Maroon for "jects" (projects) */
-}
-
-.title-blue {
-    color: #4285F4; /* Blue for "ducts" (products) */
-}
-
 h2 {
     font-size: 32px;
     font-weight: 600;
@@ -188,38 +180,6 @@ p {
     margin-bottom: 60px;
 }
 
-.project-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 30px;
-    margin-top: 40px;
-}
-
-.project-card {
-    border: 2px solid #000;
-    padding: 30px;
-    text-align: center;
-    cursor: pointer;
-    transition: all 0.3s ease;
-}
-
-.project-card:hover {
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    transform: translateY(-2px);
-}
-
-.project-card {
-    border-color: #800000; /* Maroon border for projects */
-}
-
-.product-card {
-    border-color: #4285F4 !important; /* Blue border for products */
-}
-
-.project-card h3 {
-    margin-bottom: 15px;
-}
-
 .publication-list {
     max-width: 600px;
     margin: 40px auto 0;
@@ -254,99 +214,6 @@ footer {
     font-size: 16px;
 }
 
-/* Modal Styles */
-.modal {
-    display: none;
-    position: fixed;
-    z-index: 1000;
-    left: 0;
-    top: 0;
-    width: 100%;
-    height: 100%;
-    background-color: rgba(0, 0, 0, 0.7);
-    overflow-y: auto;
-}
-
-.project-video {
-    display: block;
-    width: 100%;
-    height: auto;
-    margin: 10px 0 20px;
-    border-radius: 6px;
-    background-color: #000;
-}
-
-iframe.project-video {
-    aspect-ratio: 16 / 9;
-    border: 0;
-}
-
-.modal-content {
-    background-color: #fff;
-    margin: 10% auto;
-    padding: 30px;
-    border-radius: 8px;
-    width: 80%;
-    max-width: 600px;
-    position: relative;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-}
-
-.close {
-    color: #aaa;
-    float: right;
-    font-size: 28px;
-    font-weight: bold;
-    cursor: pointer;
-    position: absolute;
-    top: 10px;
-    right: 20px;
-}
-
-.close:hover,
-.close:focus {
-    color: #000;
-    text-decoration: none;
-}
-
-#modalContent h2 {
-    margin-top: 0;
-    color: #000;
-    font-size: 28px;
-    margin-bottom: 10px;
-}
-
-#modalContent h3 {
-    color: #666;
-    font-size: 18px;
-    font-weight: 500;
-    margin-bottom: 20px;
-}
-
-#modalContent ul {
-    margin: 20px 0;
-    padding-left: 20px;
-}
-
-#modalContent li {
-    margin-bottom: 10px;
-    line-height: 1.5;
-}
-
-#modalContent p {
-    margin-top: 20px;
-}
-
-#modalContent a {
-    color: #4285F4;
-    text-decoration: none;
-    font-weight: 500;
-}
-
-#modalContent a:hover {
-    text-decoration: underline;
-}
-
 @media (max-width: 768px) {
     body {
         padding: 0 15px;
@@ -366,19 +233,5 @@ iframe.project-video {
 
     h2 {
         font-size: 28px;
-    }
-
-    .project-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .modal-content {
-        width: 90%;
-        margin: 20% auto;
-        padding: 20px;
-    }
-
-    #modalContent h2 {
-        font-size: 24px;
     }
 }
