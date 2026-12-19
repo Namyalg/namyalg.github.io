@@ -99,6 +99,20 @@ p {
     font-style: italic;
     text-align: center;
     margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.thesis-sub {
+    text-align: center;
+}
+
+.thesis-sub a {
+    color: #4285F4;
+    text-decoration: none;
+}
+
+.thesis-sub a:hover {
+    text-decoration: underline;
 }
 
 .email-contact {
@@ -148,6 +162,13 @@ p {
 
 .news a:hover {
     text-decoration: underline;
+}
+
+.news-desc {
+    display: block;
+    margin-top: 4px;
+    font-size: 16px;
+    color: #555;
 }
 
 .social-section {
